@@ -1,0 +1,22 @@
+{
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "manageRoles": "إدارة الأدوار",
+        "roles": "الأدوار",
+        "permissions": "الأذونات",
+        "studentManagement": "إدارة الطلاب",
+        "students": "الطلاب",
+        "admissions": "القبول",
+        "studentAttendance": "حضور الطلاب",
+        "teacherManagement": "إدارة المعلمين",
+        "teachers": "المعلمين",
+        "teacherAttendance": "حضور المعلمين",
+        "classManagement": "إدارة الفصول",
+        "timetable": "جدول الحصص",
+        "assignments": "التكليفات",
+        "feesManagement": "إدارة الرسوم",
+        "feeCollection": "تحصيل الرسوم",
+        "dueFees": "الرسوم المستحقة",
+        "reports": "التقارير"
+    }
+}

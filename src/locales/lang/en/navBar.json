@@ -1,0 +1,22 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "manageRoles": "Manage Roles",
+        "roles": "Roles",
+        "permissions": "Permissions",
+        "studentManagement": "Student Management",
+        "students": "Students",
+        "admissions": "Admissions",
+        "studentAttendance": "Student Attendance",
+        "teacherManagement": "Teacher Management",
+        "teachers": "Teachers",
+        "teacherAttendance": "Teacher Attendance",
+        "classManagement": "Class Management",
+        "timetable": "Timetable",
+        "assignments": "Assignments",
+        "feesManagement": "Fees Management",
+        "feeCollection": "Fee Collection",
+        "dueFees": "Due Fees",
+        "reports": "Reports"
+    }
+}
